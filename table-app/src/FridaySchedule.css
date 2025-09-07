@@ -1,0 +1,61 @@
+/* تخلي الصفحة كلها تتلون بالرمادي */
+body,
+html {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	background: #eff1fb;
+}
+
+/* الكونتينر في نص الصفحة */
+.container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center; /* يوسط المحتوى عمودي */
+	align-items: center; /* يوسط المحتوى أفقي */
+	/* ياخد ارتفاع الشاشة كلها */
+	width: 100%;
+	font-family: "Cairo", sans-serif;
+	box-sizing: border-box;
+}
+
+h1 {
+	font-size: 28px;
+	margin-bottom: 20px;
+	color: #14308c;
+	text-align: center;
+}
+
+table {
+	width: 80%;
+	max-width: 900px;
+	border-collapse: collapse;
+	background: #fff;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+	border-radius: 10px;
+	overflow: hidden;
+	direction: rtl;
+	margin-bottom: 40px;
+}
+
+thead {
+	background: #7284b6;
+	color: #fff;
+}
+
+th,
+td {
+	padding: 14px;
+	text-align: center;
+	border: 1px solid #ddd;
+	font-size: 16px;
+}
+
+tbody tr:nth-child(even) {
+	background: #f9f9f9;
+}
+
+.supervisor {
+	font-weight: bold;
+	color: #6a1b9a;
+}
